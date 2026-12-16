@@ -1,502 +1,481 @@
 {
- "updatedAt": "2026-12-15T12:36:37.290Z",
+ "updatedAt": "2026-12-16T06:29:59.759Z",
  "items": [
   {
    "region": "Ghana",
    "source": "MyJoyOnline",
-   "title": "Bawumia to prioritise youth job creation",
-   "summary": "On paper, Ghana's economy grew by 6.9% in the third quarter of 2026. Ask a young Ghanaian where the jobs are, and you will hear a different story. A Bawumia government will prioritise answering that question.",
-   "published": "2026-12-15T06:02:26.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Mintah was losing even in Akan-speaking areas – Mussa Dankwah reveals",
-   "summary": "Mussa Dankwah, has revealed that Emmanuel Okai Mintah was losing even in Akan-speaking areas ahead of the National Democratic Congress (NDC) National Youth Organiser election, despite his media popularity and high-profile endorsements.",
-   "published": "2026-12-15T04:17:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "‘They don’t follow the crowd’ – Mussa Dankwah on NDC delegates",
-   "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, says the outcome of the National Democratic Congress (NDC) National Youth Organiser election demonstrates the independence of the party’s delegates and the limited influence of high-profile political endorsements.",
-   "published": "2026-12-15T03:58:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "‘It is time for it to go back to the North’ – Mussa Dankwah on NDC Youth Wing elections",
-   "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has attributed Basiera Saankara’s victory in the NDC National Youth Organiser election to an unwritten convention of rotating the leadership of the party’s Youth Wing between northern and southern Ghana.",
-   "published": "2026-12-15T03:16:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "NDC women and youth elections: Regional rotation gives all members a sense of belonging — Ras Mubarak",
-   "summary": "Former Member of Parliament for Kumbungu, Ras Mubarak, has praised the National Democratic Congress (NDC) for the peaceful conduct of its national youth and women’s elections, saying the rotation of leadership across different parts of the country has strengthened the party’s sense of national inclusion. He described the December 12 elections at the Anagkazo Bible […]",
-   "published": "2026-12-15T02:59:06.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Saankara’s campaign message gave him an edge over Mintah – Mussa Dankwah",
-   "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, says Basiera Saankara’s stronger campaign message and delegates’ desire for regional leadership rotation gave him an edge over Emmanuel Okai Mintah in the NDC National Youth Organiser election.",
-   "published": "2026-12-15T02:54:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Mussa Dankwah explains why establishment backing could not secure Mintah victory",
-   "summary": "Executive Director of Global InfoAnalytics, Mussa Dankwah, has explained why apparent establishment backing and widespread media visibility failed to secure Emmanuel Okai Mintah's victory in the NDC’s National Youth Organiser election.",
-   "published": "2026-12-15T00:16:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Over 70% of NDC Youth Wing delegates held degrees or higher qualifications – Mussa Dankwah",
-   "summary": "Executive Director of Global Info Analytics, Mussa Dankwah, has revealed that more than 70% of delegates who voted in the National Democratic Congress (NDC) National Youth Organiser election held university degrees or higher academic qualifications.",
-   "published": "2026-12-14T23:34:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "NDC’s North-South rotation convention shaped Saankara’s victory – Mussa Dankwah",
-   "summary": "Mussa Dankwah, says an unwritten convention to rotate the leadership of the National Democratic Congress (NDC) Youth Wing between northern and southern Ghana was a decisive factor in Basiera Saankara’s victory in the party’s National Youth Organiser election.",
-   "published": "2026-12-14T23:13:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Court adjourns Manhyia South MP’s case to January 27",
-   "summary": "An Accra High Court has granted the State (prosecution) a final adjournment to put its house in order in the case involving Nana Agyei Baffour Awuah, the Member of Parliament for Manhyia South.",
-   "published": "2026-12-14T21:45:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Four arrested over alleged illegal production and sale of alcoholic beverages",
-   "summary": "The Office of the Special Operations Assistant to the Inspector-General of Police (IGP) has arrested four suspects over alleged illegal production and sale of alcoholic beverages at Adabraka in Accra.",
-   "published": "2026-12-14T21:25:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Anti-LGBTQ+ Bill: NPP backs passage despite concerns over exemptions – Old Tafo MP",
-   "summary": "The New Patriotic Party (NPP) supports the passage of the Human Sexual Rights and Family Values Bill, 2025, despite reservations about provisions exempting certain professionals from prosecution, Member of Parliament for Old Tafo Vincent Ekow Assafuah has said.",
-   "published": "2026-12-14T19:24:37.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "Graphic Online",
-   "title": "Normeshie pledges free legal service to NDC members",
-   "summary": "A private legal practitioner contesting for a position on the National Democratic Congress (NDC) National Executive Committee (NEC), Nicholas Normeshie, has pledged to provide free legal services to party executives and members arrested while undertaking party assignments. He said, if elected, he would use his legal expertise and position within the party to provide legal representation and support to members who encountered legal difficulties in the course of their political duties. \"When elect",
-   "published": "2026-12-15T07:21:45.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "Graphic Online",
-   "title": "Assemblies to get funding for local businesses - Local Government Minister assures",
-   "summary": "The Minister of Local Government, Chieftaincy and Religious Affairs, Mahama Ayariga, is engaging the Minister of Finance, Dr Cassiel Ato Forson, to review the guidelines governing the five per cent District Assemblies Common Fund (DACF) allocation to enable assemblies to invest in local economic activities and support small businesses. The proposed review is intended to give Metropolitan, Municipal and District Assemblies (MMDAs) greater flexibility to provide seed capital to local entrepreneurs",
-   "published": "2026-12-15T07:27:28.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "Graphic Online",
-   "title": "Let assemblies set own development priorities - Asenso-Boakye to govt",
-   "summary": "The New Patriotic Party (NPP) Member of Parliament (MP) for Bantama, Francis Asenso-Boakye, has urged the government to give district assemblies greater discretion to decide which projects to fund, citing central government directives on 24-hour markets as a concern for decentralisation. Speaking in Parliament as he seconded the motion to approve the GH¢7.34 billion budget estimates for the Ministry of Local Government, Chieftaincy and Religious Affairs for 2027, Mr Asenso-Boakye said a 24-hour ",
-   "published": "2026-12-15T07:24:18.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "Graphic Online",
-   "title": "I’ll fulfil all campaign promises - New NDC National Women’s Organiser pledges",
-   "summary": "The newly elected National Women's Organiser of the National Democratic Congress (NDC), Abigail Elorm Akwambea Mensah, has pledged to fulfil all her campaign promises and build a united and formidable women's front to strengthen the party ahead of the 2028 general election. She said her victory reflected the confidence and trust delegates had reposed in her leadership and ability to deliver and gave an assurance that she would not disappoint them. Speaking to journalists after her election, Ms M",
-   "published": "2026-12-15T07:30:14.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "Graphic Online",
-   "title": "Parliament passes anti-LGBTQ+ Bill...After amendments",
-   "summary": "Parliament has passed the revised Human Sexual Rights and Family Values Bill following its reconsideration and third reading by the House yesterday. The passage was superintended by the Speaker of Parliament, Alban Sumana Kingsford Bagbin. The Bill seeks to prohibit the promotion of same-sex relationship and safeguard Ghanaian cultural and moral values. Its passage followed amendments to some provisions of an earlier version. It also came after Mr Bagbin directed the House to reconsider the legi",
-   "published": "2026-12-15T08:56:54.000Z"
+   "title": "NPP opposes removal of yellow fever vaccination card requirement for ECOWAS travel",
+   "summary": "The New Patriotic Party (NPP) has opposed President John Dramani Mahama’s proposal to remove the yellow fever vaccination certificate requirement for travel within the Economic Community of West African States (ECOWAS), warning that the move could increase the risk of cross-border disease transmission. The party argues that the yellow fever card serves as an important […]",
+   "published": "2026-12-15T19:04:52.000Z"
   },
   {
    "region": "Ghana",
    "source": "Starr FM",
-   "title": "Anti-LGBTQ+ bill: Why the “obsession with nonsense”? – Prof. Prempeh asks Parliament",
-   "summary": "Prof. Kwasi Prempeh slams Parliament’s “obsession with nonsense” as anti-LGBTQ+ bill advances",
-   "published": "2026-12-15T09:28:00.000Z"
+   "title": "Mrs Victoria Joana Kyerematen, mother of Alan Kyerematen, passes away at 106",
+   "summary": "Matriarch of the Kyerematen family passes at 106; United Party pays tribute to founder Alan Kyerematen’s mother",
+   "published": "2026-12-15T22:00:02.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Parliament committees do not need ministerial approval to summon agencies – Speaker rules",
+   "summary": "Speaker Bagbin: No ministerial veto on parliamentary summons",
+   "published": "2026-12-15T21:03:07.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "We’ve not declared support for any National Chairman aspirant – Ashanti NDC",
+   "summary": "Regional executives insist delegates remain free to vote their conscience ahead of Saturday’s National Executives Congress.",
+   "published": "2026-12-15T20:24:45.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "NPP Youth Organiser congratulates new NDC youth leaders; challenges them on 24-hour economy",
+   "summary": "Abanga Fusani Yakubu extends congratulations while urging newly elected NDC youth leaders to demand accountability on youth employment and the 24-Hour Economy.",
+   "published": "2026-12-15T20:09:08.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Privileges Committee referral: Prempeh’s language crossed the line – Asante-Otchere",
+   "summary": "Political analyst Jonathan Asante-Otchere has maintained that while Professor H. Kwasi Prempeh is entitled to express dissenting views on the anti-LGBTQ bill, the language he used was inappropriate given his stature and public standing. Speaking on Starr Today, Mr. Asante-Otchere was asked whether referring the professor to Parliament’s Privileges Committee risked creating the impression that […]",
+   "published": "2026-12-15T19:44:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Anti-LGBTQ+ Bill could invite western pressure, but Ghana has room to manage fallout – Analyst",
+   "summary": "Analyst warns of Western pressure over Ghana’s anti-LGBTQ+ bill but sees limited economic risk and room for diplomatic management",
+   "published": "2026-12-15T19:15:53.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "“If Ministers can hold dual citizenship, President and VP must be allowed too” – Asante-Otchere",
+   "summary": "Analyst strongly opposes dual citizenship for ministers, security chiefs and top state officials",
+   "published": "2026-12-15T19:09:07.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "NDC Greater Accra asks Betty Krosbi to retract allegations, apologise to Sam George",
+   "summary": "The regional functional executive committee says her remarks following the National Women’s Organiser election risk undermining party unity and discipline.",
+   "published": "2026-12-15T17:53:42.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "No Ghanaian family wants an LGBTQ child – Kwame Jantuah urges end to politicisation of Anti-LGBTQ Bill",
+   "summary": "CPP’s Kwame Jantuah urges end to politics in LGBTQ+ debate, says no Ghanaian family wants an LGBTQI child",
+   "published": "2026-12-15T15:09:21.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Kojo Danquah leads NDC Deputy Communications Officer race – ICS poll",
+   "summary": "The ICS Research Center survey also puts Edwin Nii Lantey Vanderpuye ahead in the National Chairman race.",
+   "published": "2026-12-15T13:06:29.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Parliament passes constitutional amendment allowing dual citizens to contest for MP, hold key public offices",
-   "summary": "Parliament has approved a proposed constitutional amendment seeking to remove restrictions on Ghanaians with dual citizenship from contesting parliamentary elections and holding key public offices.",
-   "published": "2026-12-15T12:28:34.000Z"
+   "title": "Ghana Immigration Service warns landlords to verify foreign tenants or face jail",
+   "summary": "The Immigration Act's harbouring offence carries a maximum of two years, while the officer put the risk at up to five years.",
+   "published": "2026-12-16T06:23:03.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "NDC Vice Chairman aspirant proposes insurance company for party members",
-   "summary": "NDC National Vice Chairman aspirant Samuel Addo Otoo has proposed an insurance company to cater for party members, saying those injured in the line of duty should not have to rely on sympathy to access support.",
-   "published": "2026-12-15T12:27:16.000Z"
+   "title": "Government begins procurement for seven 5,000-seater regional stadiums",
+   "summary": "The 10,000-seater stadiums at Sunyani and Damongo will have a swimming pool, while procurement has started for the seven smaller ones.",
+   "published": "2026-12-16T06:20:57.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Ghana Sports Fund expresses gratitude following successful official launch",
-   "summary": "The Ghana Sports Fund (GSF) has expressed appreciation to government officials, corporate institutions, sports federations and other stakeholders following the successful launch of the initiative, which is expected to provide sustainable financing for sports development in the country.",
-   "published": "2026-12-15T12:24:12.000Z"
+   "title": "Ghana weather for Wednesday: Bole hits 39°C as mist spreads in the south",
+   "summary": "Bole reaches 39°C and the north stays dry and hazy, while mist spread across the south on Wednesday morning.",
+   "published": "2026-12-16T06:19:02.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "What changed in the anti-LGBTQ+ Bill between 2021 and the version on Mahama's desk",
-   "summary": "The Committee cut victim compensation and privacy clauses, but Parliament kept both promotion offences in 2024 and 2025.",
-   "published": "2026-12-15T12:06:49.000Z"
+   "title": "Data Price Check: What 1GB, 5GB and 10GB cost on MTN, Telecel and AT on 16 December",
+   "summary": "AT's 10GB bundle still costs GH¢100 with no expiry, MTN's 1GB still costs GH¢10 for 826.72MB, and Telecel's bundles page could not be read on Wednesday.",
+   "published": "2026-12-16T06:16:04.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Otumfuo forgives 12 chiefs fined over Yabehene case, rules Krapa stool belongs to Aduana clan",
-   "summary": "Otumfuo fined the committee chiefs one ram each, then accepted their plea for forgiveness at Manhyia, and he gave the Aduana clan the Krapa No. 1 Stool.",
-   "published": "2026-12-15T12:05:18.000Z"
+   "title": "Sir Sam Jonah urges digital land registry to unlock investment and housing",
+   "summary": "Judicial Service data shows High Courts resolved only 16.23% of 3,744 new land cases in 2022/2023 as Ghana faces a 1.8 million housing deficit.",
+   "published": "2026-12-16T06:13:16.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Viral Calgary shelter video of Ghanaian women is from 2024, not December 2026",
-   "summary": "A viral reel labels a Global News report on two Ghanaian women in a Calgary shelter as December 2026, but it aired on 18 October 2024.",
-   "published": "2026-12-15T12:05:03.000Z"
+   "title": "Tanzania gives Agape Gospel Band TSh 23m for studio and bereaved families",
+   "summary": "Prime Minister Mwigulu Nchemba also pledged ongoing support as five of the nine late musicians were buried at Kondo Cemetery in Dar es Salaam.",
+   "published": "2026-12-16T06:13:10.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Parliament passes dual citizenship Bill to let dual citizens become MPs and ministers",
-   "summary": "Dual citizens will still be barred from becoming President, Vice-President or Speaker, lead sponsor Kennedy Osei Nyarko says.",
-   "published": "2026-12-15T12:04:45.000Z"
+   "title": "ECOWAS turns to Ghana for AU response to xenophobic attacks in South Africa",
+   "summary": "The 70th summit's final communiqué also sets a mid-2027 target for a Sahel pact, backs Nigeria's UN Security Council bid and targets Kush drug abuse.",
+   "published": "2026-12-16T06:13:08.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Adam Mutawakilu donates 50-seater bus to Damongo nursing college",
-   "summary": "Ghana Water Limited MD Adam Mutawakilu has donated a 50-seater bus to the Damongo Nursing and Midwifery Training College at its 20th anniversary celebration.",
-   "published": "2026-12-15T11:38:10.000Z"
+   "title": "Russian firm used AI to lure Africans into Ukraine war, OpenAI, Anthropic and Meta say",
+   "summary": "Men in 16 African countries were targeted, though Ghana is not on the lists, and 62 Ghanaians have died in the war.",
+   "published": "2026-12-16T06:06:34.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Ato Forson asks Black Sherif to 'lock in' on New Economy's creative arts pillar",
-   "summary": "The minister says the government has big plans for tourism and the arts, and hopes to attend this year's Zaama Disco.",
-   "published": "2026-12-15T11:10:45.000Z"
+   "title": "Kris Bowers' score for The Eyes of Ghana makes 99th Oscars shortlist",
+   "summary": "Twenty scores advanced from 129 entries, and Breakwater says the film has passed 3 million views since its free YouTube release.",
+   "published": "2026-12-16T06:01:52.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Ghana TVET Service investigates alleged double collection of PTA levies at Ho Technical Institute",
-   "summary": "The Ghana TVET Service has condemned alleged attempts by some heads and facilitators of Ho Technical Institute to collect double Parent-Teacher Association (PTA) levies from parents.",
-   "published": "2026-12-15T10:46:24.000Z"
+   "title": "Foreign Affairs Ministry seeks family of Stephen Kofi Boamah in Germany",
+   "summary": "The ministry wants to deliver an important message to relatives of Stephen Kofi Boamah, born in Accra on May 17, 1966, and urges leads through IPAB.",
+   "published": "2026-12-16T05:59:24.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Dismissing, demoting not enough in sexual harassment cases - Brako-Powers on GES interdiction of teachers",
-   "summary": "Legal practitioner Austin Kwabena Brako-Powers says dismissing or demoting individuals accused of sexual harassment is not enough, calling for broader accountability from the lowest level right to the Ministry following GES' interdiction of 10 teachers.",
-   "published": "2026-12-15T10:02:49.000Z"
+   "title": "NPA assesses insurance cover for Jema blast businesses and tanker",
+   "summary": "The Fire Service says residents should wait for assessments before rebuilding, while MIHOSO says the blast collapsed the businesses of indigenous women.",
+   "published": "2026-12-16T05:54:54.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "‘We have the momentum to take on Haiti’ – Sharon Sampson",
-   "summary": "Black Queens forward Sharon Sampson is confident Ghana can overcome Haiti in their final intercontinental play-off and secure a place at the 2027 FIFA Women’s World Cup in Brazil.",
-   "published": "2026-12-15T09:57:32.000Z"
+   "title": "Fire guts Maxbuy electronics shop at Circle in Accra",
+   "summary": "Firefighters from two stations brought the blaze under control, and no one was hurt; the cause is not yet known.",
+   "published": "2026-12-16T05:54:51.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Government names 10 locations for new regional stadiums, with Ho to host biggest facility",
-   "summary": "The government has announced the locations for the construction of 10 new multi-purpose regional stadiums, with Ho in the Volta Region set to receive the largest facility under the planned infrastructure programme.",
-   "published": "2026-12-15T09:27:30.000Z"
+   "title": "Tesla wins EU-wide approval to roll out Assisted Driving",
+   "summary": "The European Commission cleared Tesla's driver-assistance system for all 27 member states, with a lower speed margin and a new name.",
+   "published": "2026-12-16T05:54:47.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Government commits GH¢804m to fund construction of 10 regional stadiums – Kofi Adams",
-   "summary": "Sports and Recreation Minister Kofi Adams says the government will fully finance the construction of 10 new multi-purpose regional stadiums, with GH¢804 million already earmarked for the project over the 2026 and 2027 financial years.",
-   "published": "2026-12-15T09:19:15.000Z"
+   "title": "Ghana's banking sector profit falls 21.7% as lower rates and provisions bite",
+   "summary": "Secured credit registered by the Collateral Registry still jumped 92.8% to GH¢37.8 billion in the third quarter, even as the number of registrations fell 18.4%.",
+   "published": "2026-12-16T05:54:42.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "What is MoMo Boost? How MTN's MoMo overdraft works, what it costs and how to opt out",
-   "summary": "Forms Capital and MobileMoney Fintech renamed the service from XtraBalance in July 2026, and existing users kept their limits and repayment arrangements.",
-   "published": "2026-12-15T08:56:15.000Z"
+   "title": "NPP opposes Mahama's plan to drop yellow fever card checks for ECOWAS travel",
+   "summary": "The party wants the card kept but verified digitally, and cites 450 suspected cases in Ghana's outbreak as of November 9.",
+   "published": "2026-12-16T05:54:41.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "published": "2026-12-15T10:24:52.000Z"
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "published": "2026-12-16T05:53:15.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-   "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-   "published": "2026-12-15T08:47:52.000Z"
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+   "published": "2026-12-16T01:44:27.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-   "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-   "published": "2026-12-15T07:53:41.000Z"
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "published": "2026-12-15T21:32:38.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Venezuela pardons more than 1,000 people detained over political protests",
-   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-   "published": "2026-12-15T11:21:45.000Z"
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "published": "2026-12-15T18:02:43.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Top court asks for Air India crash report to be submitted confidentially",
-   "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-   "published": "2026-12-15T11:29:12.000Z"
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+   "published": "2026-12-15T17:02:38.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-   "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-   "published": "2026-12-15T11:32:52.000Z"
+   "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+   "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+   "published": "2026-12-15T19:32:53.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-   "published": "2026-12-15T11:00:17.000Z"
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+   "published": "2026-12-15T18:22:58.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "US star Dionne Warwick, 86, announces retirement from performing",
-   "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-   "published": "2026-12-15T11:08:09.000Z"
+   "title": "Israel and EU's top diplomats promise to repair strained relations",
+   "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+   "published": "2026-12-15T14:46:47.000Z"
   },
   {
    "region": "World",
    "source": "BBC News Africa",
-   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-   "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-   "published": "2026-12-15T11:32:52.000Z"
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "published": "2026-12-16T00:25:42.000Z"
   },
   {
    "region": "World",
    "source": "BBC News Africa",
-   "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
-   "summary": "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
-   "published": "2026-12-15T11:37:02.000Z"
+   "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+   "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+   "published": "2026-12-16T05:41:11.000Z"
   },
   {
    "region": "World",
    "source": "BBC News Africa",
-   "title": "South Africa's poet laureate Wally Serote dies aged 82",
-   "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-   "published": "2026-12-15T11:19:06.000Z"
+   "title": "Uganda arrests former army commander for 'subversive activities'",
+   "summary": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+   "published": "2026-12-15T17:32:59.000Z"
   },
   {
    "region": "World",
    "source": "BBC News Africa",
-   "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-   "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-   "published": "2026-12-15T07:53:08.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News Africa",
-   "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-   "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-   "published": "2026-12-14T22:17:46.000Z"
+   "title": "Belgium confirms raids on houses linked to DR Congo president",
+   "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+   "published": "2026-12-15T16:49:17.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-   "summary": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
-   "published": "2026-12-15T12:18:24.000Z"
+   "title": "Death toll from India’s mine blast rises to at least 18",
+   "summary": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+   "published": "2026-12-16T05:52:18.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Tunisia’s court upholds life sentence for Rached Ghannouchi",
-   "summary": "Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.",
-   "published": "2026-12-15T12:14:54.000Z"
+   "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+   "published": "2026-12-16T05:09:41.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Photographer tells stories of children’s realities in Gaza",
-   "summary": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-   "published": "2026-12-15T11:58:16.000Z"
+   "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+   "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+   "published": "2026-12-16T04:54:05.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Is the EU able to survive Europe’s rising far-right tide?",
-   "summary": "Centre-right political parties have been collaborating with far-right parties, raising alarm.",
-   "published": "2026-12-15T11:57:48.000Z"
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+   "published": "2026-12-16T04:49:01.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
-   "summary": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
-   "published": "2026-12-15T11:48:47.000Z"
+   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "summary": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
+   "published": "2026-12-16T04:44:00.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
-   "summary": "Israel's new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.",
-   "published": "2026-12-15T11:38:48.000Z"
+   "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "summary": "Anthropic, OpenAI and Meta say the network used their services to recruit foreign nationals for Russia's army.",
+   "published": "2026-12-16T04:21:37.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Aden: Between the Houthi threat and political disputes",
-   "summary": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
-   "published": "2026-12-15T11:36:36.000Z"
+   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+   "summary": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
+   "published": "2026-12-16T03:48:34.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-   "summary": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-   "published": "2026-12-15T11:23:59.000Z"
+   "title": "IPL auction 2027 live: Player draft, PSL signings, withdrawals,",
+   "summary": "Live updates on the 2027 IPL player auction, PSL player announcements, withdrawals, salaries and teams.",
+   "published": "2026-12-16T03:45:00.000Z"
   },
   {
    "region": "World",
    "source": "DW",
-   "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
-   "summary": "The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.",
-   "published": "2026-12-14T21:34:00.000Z"
+   "title": "Germany: Success of AfD puts democracy to the test",
+   "summary": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
+   "published": "2026-12-15T22:06:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "summary": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.",
+   "published": "2026-12-15T19:52:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "Will tougher EU trade rules change Southeast Asia?",
+   "summary": "Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.",
+   "published": "2026-12-15T14:35:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+   "summary": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
+   "published": "2026-12-15T13:59:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "India-EU trade deal: The real test begins for Indian firms",
+   "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?",
+   "published": "2026-12-15T13:22:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "International Criminal Court receives EU's Sakharov Prize",
+   "summary": "The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.",
+   "published": "2026-12-15T13:14:00.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
-   "summary": "Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.",
-   "published": "2026-12-15T12:26:31.000Z"
+   "title": "Cuba pardons more than 700 prisoners in agreement with Vatican",
+   "summary": "Cuba announced on Tuesday that it would pardon 709 prisoners under an agreement with the Vatican, marking the island's third round of releases this year. The decision comes as US President Donald Trump intensifies pressure on the communist-led government through a de facto oil embargo.",
+   "published": "2026-12-16T04:24:56.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Meta fined €275 million by French watchdog over online advertising practices",
-   "summary": "French regulators on Tuesday fined Meta €275 million for abusing its dominant position in the online advertising sector on social media. The parent company of Facebook and Instagram is accused of discriminatory behaviour in refusing to include French company Adloox in its advertising verification partnerships.",
-   "published": "2026-12-15T12:14:56.000Z"
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "summary": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were sent to the Caribbean nation in October as part of an effort to combat armed groups and locate four missing airmen.",
+   "published": "2026-12-16T03:18:17.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Indonesia plagued by invisible toxic cocktail of microplastics",
-   "summary": "Indonesians ingest an average of 15 grams of microplastics every month, according to a Cornell University study. That’s more than in any other country. Invisible to the naked eye, these particles are everywhere: in the air, in water, in fish, even in people's arteries. In Jakarta, where pollution is soaring, the authorities are struggling to respond. The health minister has even urged people to wear masks when it rains.",
-   "published": "2026-12-15T10:49:42.000Z"
+   "title": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+   "summary": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.",
+   "published": "2026-12-16T00:54:53.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
-   "summary": "Massive blasts at an explosives factory near Belgrade on Saturday killed 14 people and destroyed hundreds of homes. The cause of the explosions is still unknown but officials warn that the disaster risks putting pressure on an already tight TNT supply across the region.",
-   "published": "2026-12-15T09:46:52.000Z"
+   "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+   "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10 others. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
+   "published": "2026-12-15T23:02:39.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
-   "summary": "World leaders will turn to the risks posed by rapid advances in AI on Tuesday as the G20 summit in Florida enters its final day, with host US President Donald Trump due to round off the gathering by dining privately with Chinese President Xi Jinping. Follow our liveblog for all the latest updates.",
-   "published": "2026-12-15T08:57:31.000Z"
+   "title": "Tesla's self-driving system wins EU-wide approval",
+   "summary": "A qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from \"Full Self-Driving\" to \"Assisted Driving\" to avoid making drivers overly complacent. Also in the segment, Warren Buffett's will reveals the late billionaire had set aside millions for long-time employees and friends as well as family members, while leaving the bulk of his wealth to charity.",
+   "published": "2026-12-15T22:18:38.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "A technical incident disrupts FRANCE 24's broadcasts and digital platforms",
-   "summary": "A technical incident is currently affecting FRANCE 24's broadcasts and digital platforms. We apologise for any inconvenience caused and will resume our normal programming as soon as possible.",
-   "published": "2026-12-15T07:02:29.000Z"
+   "title": "🔴Live: President Trump give press conference to conclude G20 summit",
+   "summary": "",
+   "published": "2026-12-15T21:59:02.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
-   "summary": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under Benjamin Netanyahu. The visit, which includes a stop in the occupied West Bank, comes as Israel continues to bomb Gaza and rights groups urge the EU to keep up pressure.",
-   "published": "2026-12-15T07:01:28.000Z"
+   "title": "‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery",
+   "summary": "Donald Trump has been accused of falling asleep during the G20 summit he hosted in Florida, after viral footage appeared to show him struggling to stay awake. While the images are authentic, they do not establish whether the US president was actually asleep. The clip has sparked online mockery, with users dubbing him “Sleepy Donald” or “Dozy Don”, turning his own nickname for Joe Biden against him. Vedika Bahl takes a closer look at the footage and the viral reactions in Truth or Fake.",
+   "published": "2026-12-15T21:26:29.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
-   "summary": "US President Donald Trump will try to sell world leaders on light AI regulation on Tuesday as the G20 summit near Miami wraps up, despite calls from several of his counterparts for stronger safeguards. The US president will then dine with China's Xi Jinping, less than a month before their trade truce runs out on January 10.",
-   "published": "2026-12-15T04:09:29.000Z"
+   "title": "Zelensky says he is ready to step down if Russia ends the war",
+   "summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.",
+   "published": "2026-12-15T21:25:25.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "Moroccan outsourcing giants sees AI as an opportunity",
-   "summary": "While AI is swiftly taking over routine tasks, Intelcia's operations manager says this will not result in job losses, but free up time for high-value tasks.",
-   "published": "2026-12-15T11:28:56.000Z"
+   "title": "Spain: Giant handcrafted nativity scene celebrates 35 years of work",
+   "summary": "Thirty-five years in the making, a spectacular nativity scene featuring more than 450 miniature figures and around 180 buildings is captivating visitors to Almería's town hall in southern Spain this Christmas.",
+   "published": "2026-12-15T21:45:28.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "French troops return to Chad as military ties resume",
-   "summary": "Relations between France and its former colony nosedived in 2024, when Chad ended a six-decade security arrangement with Paris by ordering French troops out",
-   "published": "2026-12-15T10:45:59.000Z"
+   "title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+   "summary": "Scenes of jubilation and anxious anticipation marked the return of 500 Ukrainian servicemen from Russian captivity on Tuesday. The exchange, which also saw Kyiv release 500 Russian prisoners of war, marked the first phase of a landmark agreement between the two countries.",
+   "published": "2026-12-15T21:05:13.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "China: Earthquake survivors struggle to stay warm in emergency shelters",
-   "summary": "Thousands of earthquake survivors are facing freezing temperatures in northwestern China as the death toll rises to 62. Authorities are rushing emergency supplies to devastated communities.",
-   "published": "2026-12-15T10:30:03.000Z"
+   "title": "Ghana urges end to Strait of Hormuz stand off as Iran puts blame on US",
+   "summary": "The Strait of Hormuz could reopen in two days if Washington fulfills its commitments, Iran’s foreign minister during a visit to Accra on Tuesday. His Ghanaian counterpart stressed the need to bring an end to the standoff.",
+   "published": "2026-12-15T20:58:46.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "South African police foil alleged $50,000 bid to secure Kemi Seba’s release",
-   "summary": "South African police said Tuesday they had arrested three people on suspicion of planning to bribe a magistrate to free anti‑Western activist Kemi Seba, who has been detained since April and is wanted by Benin over an alleged foiled coup plot.",
-   "published": "2026-12-15T10:14:25.000Z"
+   "title": "Wire car 'Grand Prix' brings Emmy glory to small South African town",
+   "summary": "Every September since 2010, South Africa's remote Philipstown has attracted visitors to its WireCar Grand Prix, when youngsters race chunky model cars painstakingly crafted from twisted wire. This November, a film about the event won the International Emmy Awards prize for a sports documentary.",
+   "published": "2026-12-15T20:11:18.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "Senegal president enforces 2027 budget by decree amid IMF bailout talks",
-   "summary": "Senegal's President Bassirou Diomaye Faye on Monday ordered into force the country's 2027 budget bill, bypassing Parliament to implement what the IMF has said is a crucial step in finalising a $2.2-billion bailout deal.",
-   "published": "2026-12-15T09:35:34.000Z"
+   "title": "Iran says Strait of Hormuz could reopen if US abides by Pakistan-brokered deal",
+   "summary": "Iran's foreign minister on Tuesday said the Strait of Hormuz could reopen within two days if the US honors a Pakistan-brokered June agreement.",
+   "published": "2026-12-15T19:03:09.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "Jerusalem: Firefighters rescue 53 people from burning high-rise building",
-   "summary": "Firefighters rescued 53 people after a major fire broke out overnight in the Migdal Ha'ir building on Ben Yehuda Street, on Tuesday 15 December 2026.",
-   "published": "2026-12-15T09:11:29.000Z"
+   "title": "Guterres bids farewell to UN, urges nations to defend cooperation",
+   "summary": "Outgoing United States Secretary-General Antonio Guterres urged member states to remain determined in carrying forward the work of the world body in his farewell speech on Monday, saying he was leaving office with a heavy heart.",
+   "published": "2026-12-15T18:48:45.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
-   "summary": "World leaders attending the G20 summit gathered at Donald Trump's Mar-a-Lago estate in Palm Beach, on Monday 14 December for a formal banquet and the traditional family photograph.",
-   "published": "2026-12-15T08:12:31.000Z"
+   "title": "Cuba pays tribute to Nelson Mandela with life-size statue unveiled in Havana",
+   "summary": "A life-size statue of Nelson Mandela was unveiled on Monday in Havana's Vedado district, in a ceremony attended by Cuban and South African officials.",
+   "published": "2026-12-15T16:35:33.000Z"
   },
   {
    "region": "World",
    "source": "Africanews",
-   "title": "Ukraine: Russian airstrikes damage homes and school in Zaporizhzhia",
-   "summary": "At least nine people, including a 13-year-old girl, were injured in Russian strikes on Zaporizhzhia, Ukraine's State Emergency Service said on Tuesday 15 December. The attacks damaged homes and an educational facility as diplomatic talks continued at the G20 summit.",
-   "published": "2026-12-15T07:39:11.000Z"
+   "title": "Further $20 million paid in Zimbabwe farm seizure compensation",
+   "summary": "The total paid so far to foreign governments is $60 million, almost half the amount owed for farms confiscated during a botched land reform drive in the 2000s.",
+   "published": "2026-12-15T16:07:28.000Z"
   }
  ]
 }
