@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:21:49.843Z",
+ "updatedAt": "2026-12-17T22:45:41.709Z",
  "items": [
   {
    "region": "Ghana",
@@ -45,41 +45,6 @@
   },
   {
    "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "‘In Ghana, developments don’t vote’ – Yammin makes case for stronger NDC grassroots",
-   "summary": "NDC National Organiser aspirant Joseph Yammin has warned that the government’s development achievements alone will not guarantee the party's victory in the 2028 general election.",
-   "published": "2026-12-17T03:40:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Some Mahama appointees have abandoned NDC grassroots – Yammin",
-   "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has accused some appointees of President John Mahama of abandoning the party’s grassroots after assuming public office.",
-   "published": "2026-12-17T03:27:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "NDC to demand greater accountability from appointees after Dec. 19 Congress – Yammin",
-   "summary": "National Democratic Congress (NDC) National Organiser aspirant Joseph Yammin has warned that government appointees who neglect the party’s grassroots will face greater scrutiny after its December 19 National Delegates Congress.",
-   "published": "2026-12-17T02:58:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "70% of NDC secretariat personnel have moved into government – Yammin",
-   "summary": "NDC National Organiser aspirant Joseph Yammin has revealed that 70% of the party’s secretariat personnel have moved into government, leaving the party struggling to address the concerns of its grassroots supporters.",
-   "published": "2026-12-17T02:40:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Investigate me, or I will sue you – Yammin to Attorney General over galamsey allegations",
-   "summary": "NDC National Organiser aspirant Joseph Yammin has threatened to sue his own government over allegations linking him to illegal mining, demanding that the Attorney General’s directive to investigate him be acted on.",
-   "published": "2026-12-17T00:55:06.000Z"
-  },
-  {
-   "region": "Ghana",
    "source": "Graphic Online",
    "title": "Communications Committee Chair warns AI could widen Africa's rural-urban digital divide",
    "summary": "The Chairperson of Parliament's Select Committee on Information and Communications, Dr Abed-Nego Lamangin Bandim, has cautioned African governments against pursuing artificial intelligence ambitions without first addressing persistent inequalities in internet connectivity, digital infrastructure and access to technology. He warned that unless rural communities were deliberately included in national digital transformation programmes, the benefits of artificial intelligence could become concentrat",
@@ -122,108 +87,185 @@
   },
   {
    "region": "Ghana",
-   "source": "3News",
-   "title": "Takoradi Port deploys QR code technology to boost efficiency and competitiveness",
-   "summary": "The move comes as Takoradi Port consolidates its position as a major maritime gateway, particularly for Ghana’s mineral exports, industrial raw material imports and the country’s growing oil and gas industry.",
-   "published": "2026-12-17T18:13:44.000Z"
+   "source": "Starr FM",
+   "title": "NDC bans proxy voting, insists on physical presence at National Congress",
+   "summary": "NDC bans proxy voting as party sets strict rules for national congress",
+   "published": "2026-12-17T19:48:06.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "New NDC executives will consolidate party’s gains – Fifi Kwetey",
+   "summary": "NDC gears up for leadership renewal as congress elects executives to consolidate gains",
+   "published": "2026-12-17T19:38:59.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Sanction MPs who absent themselves from Parliament – Analyst",
+   "summary": "Persistent absenteeism in Parliament draws sharp criticism from Governance Expert",
+   "published": "2026-12-17T19:25:26.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "‘I’ll ensure seamless coordination between party and government communication if elected – Dr Ayeh",
+   "summary": "The presidential aide says experience and proven track record set him apart ahead of NDC delegates’ vote this Saturday",
+   "published": "2026-12-17T17:05:51.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "First Lady consoles family of third victim of Jema gas tanker explosion",
+   "summary": "Mrs Lordina Mahama expresses solidarity with her hometown community as authorities mobilise relief support",
+   "published": "2026-12-17T16:20:35.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "NDC must focus on governance and development, not political slogans – Lecturer",
+   "summary": "Dr Kwasi Amakye-Boateng says the governing party must support the government’s development agenda rather than focus primarily on future electoral contests.",
+   "published": "2026-12-17T15:49:01.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Africa must strengthen its voice in global affairs, protect strategic interests – Ablakwa",
+   "summary": "The Foreign Affairs Minister says Africa must become a more influential participant in global decisions as Ghana prepares to lead the African Union.",
+   "published": "2026-12-17T15:30:29.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Mahama focused on current mandate, has no third-term ambition – Jefferson Affordofe",
+   "summary": "The NDC’s UK and Ireland Chapter Youth Organiser says the President has no intention of extending his time in office beyond the constitutional limit.",
+   "published": "2026-12-17T13:49:48.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Party loyalty must not silence MPs’ independent judgement – Afenyo-Markin",
+   "summary": "The Minority Leader says MPs on both sides of the House must hold the Executive accountable, regardless of party affiliation.",
+   "published": "2026-12-17T13:00:56.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "Starr FM",
+   "title": "Executive influence weakening parliamentary oversight – Afenyo-Markin",
+   "summary": "The Minority Leader says Parliament needs greater institutional independence and technical capacity to scrutinise government decisions and spending.",
+   "published": "2026-12-17T12:56:58.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Two For Good Foundation partners GNAD to train deaf persons with vocational skills to boost employment opportunities",
-   "summary": "The initiative include a free beauty skills training and is being implemented by Two For Good Foundation to mark its official launch.",
-   "published": "2026-12-17T17:56:04.000Z"
+   "title": "KBTH introduces QR code feedback system to address patient concerns over staff attitude",
+   "summary": "The initiative is expected to give patients a more accessible channel to rate the quality of services received and flag concerns, particularly over staff attitude and delays in accessing care.",
+   "published": "2026-12-17T22:33:07.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Nii Armah Ashietey says his NDC chairmanship campaign is 'getting close' to GH¢5m",
-   "summary": "The former Klottey Korle MP also rejected a Global InfoAnalytics poll putting him on 1% and alleged his banners are being removed before Saturday's congress.",
-   "published": "2026-12-17T17:38:06.000Z"
+   "title": "Korle Bu Teaching Hospital authorities tackle no-bed syndrome with 80 new beds",
+   "summary": "The intervention is expected to help reduce delays in admitting patients, particularly those requiring urgent care at the Accident and Emergency Department.",
+   "published": "2026-12-17T22:22:17.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Kwame Opoku named GPL Matchweek 14 Fans’ Choice Player of the Week",
-   "summary": "Bibiani Gold Stars striker Kwame Opoku has been named the Ghana Premier League Fans’ Choice Player of the Week for Matchweek 14 following his outstanding performance in the club’s victory over FC AshantiGold ’04.",
-   "published": "2026-12-17T17:35:02.000Z"
+   "title": "8 districts in Northern Ghana to benefit from 7-year climate resilience project that supports smallholder farmers",
+   "summary": "The project is being implemented by the Environmental Protection Authority (EPA), with the United Nations Environment Programme (UNEP) serving as the accredited entity supporting Ghana to access the funding.",
+   "published": "2026-12-17T22:12:59.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Parliament rescinds and raises 2027 budgets for judiciary and Tourism Ministry",
-   "summary": "MPs added GH¢136 million in internally generated funds to the judiciary's vote and fixed a GH¢82.2 million omission in Tourism's estimates.",
-   "published": "2026-12-17T17:24:25.000Z"
+   "title": "Korle Bu lab workers' threat: Management confident of averting December 25 strike",
+   "summary": "But Board Chairman of the Hospital, Professor Titus Beyuo, says the matter is receiving attention from the Management, Board and the Ministry of Health, following a referral to the National Labour Commission.",
+   "published": "2026-12-17T21:58:30.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Parliament pledges to prioritise Consumer Protection Bill in memory of Kofi Kapito",
-   "summary": "MPs from both sides urged passage of the Bill, first drafted in 2006, as the House prepares to adjourn on Friday.",
-   "published": "2026-12-17T17:23:25.000Z"
+   "title": "The bubble gun frenzy: When children's toy becomes adults' plaything",
+   "summary": "The increased demand has pushed prices to between GH¢150 and GH¢200, with some toy shops struggling to keep up with orders as stocks run low.",
+   "published": "2026-12-17T20:51:03.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Government sends basic school curriculum review to Cabinet, Apaak tells Parliament",
-   "summary": "Deputy Education Minister Clement Apaak says the reform adds coding, robotics, AI and digital literacy, days after private schools sought a delay to 2028.",
-   "published": "2026-12-17T17:21:25.000Z"
+   "title": "Ecobank Transnational falls 3.74% as GSE index drops 0.28% on Thursday",
+   "summary": "MTN Ghana took 83.5% of Thursday's value, while HORDS LTD and Intravenous Infusions rose in thin trade.",
+   "published": "2026-12-17T20:40:00.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Some NDC delegates are selling their votes, party elections official Tanko-Computer says",
-   "summary": "Rashid Tanko-Computer said some delegates approach candidates and ask to be given something, two days before the NDC elects its national officers.",
-   "published": "2026-12-17T17:20:25.000Z"
+   "title": "Diaspora Affairs Office to launch app to ease delivery of medical, educational donations from abroad",
+   "summary": "Ghana continues to benefit from financial contributions from its diaspora. In 2025, the country received an estimated US$7.8 billion in remittances, representing nearly seven per cent of Gross Domestic Product (GDP)",
+   "published": "2026-12-17T19:40:54.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
-   "summary": "He noted that the shea, cashew and mango industries had enormous potential to improve rural livelihoods, create employment and promote economic development, particularly for women and young people.",
-   "published": "2026-12-17T17:18:34.000Z"
+   "title": "Why Parliament must take a second look at referral of Prof H. Kwasi Prempeh to the Privileges Committee",
+   "summary": "Admittedly, if it were me, I would probably have chosen different wording. However, describing legislation as a “stupid law” is not necessarily the same as describing Parliament as a stupid institution.",
+   "published": "2026-12-17T19:28:47.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Bosomtwe DCE laments effects of dusty roads on residents' health and businesses",
-   "summary": "His concerns centred on routes such as Abidjan Nkwanta to Kuntenase, Lake Road, Nyameani to Atafram, and other places, with renewed public frustration over dust along Lake Bosomtwe approaches.",
-   "published": "2026-12-17T16:55:18.000Z"
+   "title": "MP Akwasi Konadu wants AG and EOCO before Lands Committee over Yamin probe",
+   "summary": "He says questions on the 17-month probe have not been scheduled, and that he will file an urgent one to force answers.",
+   "published": "2026-12-17T19:03:37.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Teacher deficit hits Atwima Mponua, DCE appeals for urgent government intervention",
-   "summary": "This leaves the district with a deficit of approximately 799 teachers, a situation he described as worrying and one that could undermine efforts to improve the quality of education and academic performance among pupils and students.",
-   "published": "2026-12-17T16:39:12.000Z"
+   "title": "Dual citizenship should not bar Ghanaians from public office, but safeguards needed — Amanda Clinton",
+   "summary": "If approved, dual citizens could contest parliamentary elections without renouncing their foreign citizenship, and could also be considered for senior government, diplomatic and national security positions.",
+   "published": "2026-12-17T18:56:01.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "NDC ready for peaceful, orderly national executive elections - Fifi Kwetey",
-   "summary": "The National Democratic Congress (NDC) has said it has completed the major operational and logistical arrangements for its national executive elections scheduled for Saturday, December 19 at the Accra Sports Stadium.",
-   "published": "2026-12-17T16:17:56.000Z"
+   "title": "Thailand still requires some women to wait 310 days to remarry a man",
+   "summary": "A doctor's certificate can waive the 310-day wait, and a UN committee asked Thailand in July 2025 to repeal the rule.",
+   "published": "2026-12-17T18:51:25.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "84 aspirants to contest 16 positions at NDC national congress",
-   "summary": "A total of 84 aspirants are expected to contest 16 positions across seven categories at the National Democratic Congress (NDC) national executive elections.",
-   "published": "2026-12-17T16:00:23.000Z"
+   "title": "Swedish court fines preschool teacher for taping children's mouths shut",
+   "summary": "The Court of Appeal for Western Sweden overturned an April acquittal and ordered her to pay 91,000 kronor in fines and damages to six pupils.",
+   "published": "2026-12-17T18:50:25.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Parliament approves GNPC's 2027 budget after Minority quorum challenge stalls vote",
-   "summary": "Afenyo-Markin had the question held because fewer than 138 MPs were present. The plan projects a US$266.47 million funding gap.",
-   "published": "2026-12-17T15:57:34.000Z"
+   "title": "Codetrain Africa builds free SpeakGa web app to teach and preserve Ga",
+   "summary": "The browser tool pairs 3,919 checked dictionary entries with 62,368 Ga Bible verses and voice clips, as a new study warns Ga is fading in Accra classrooms.",
+   "published": "2026-12-17T18:48:25.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Chamber of Licensed Gold Buyers call for system that tracks Ghana’s gold from mine to export",
-   "summary": "SWISSAID puts the gap at 76.1 tonnes in 2022 and 25 tonnes in both 2023 and 2024. It estimates a further fall to 7.2 tonnes in 2025, about 90 per cent below the 2022 peak.",
-   "published": "2026-12-17T15:54:37.000Z"
+   "title": "Ghana Army's 2 Infantry Battalion keeps a white ram at Staff Sergeant rank",
+   "summary": "Numbered 562016, Staff Sergeant Charles IX leads the Corps of Drums at Myohaung Barracks in Takoradi, where soldiers held their 64th mascot memorial.",
+   "published": "2026-12-17T18:47:25.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Nii Armah Ashietey condemns vote buying; says he's a 'disciplinarian'",
+   "summary": "National Democratic Congress (NDC) chairmanship aspirant Nii Armah Ashietey has condemned vote buying and moneycracy in Ghanaian politics.",
+   "published": "2026-12-17T18:47:13.000Z"
+  },
+  {
+   "region": "World",
+   "source": "BBC News",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "published": "2026-12-17T22:21:37.000Z"
   },
   {
    "region": "World",
@@ -242,16 +284,30 @@
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "published": "2026-12-17T14:55:05.000Z"
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "published": "2026-12-17T16:38:34.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "published": "2026-12-17T14:03:48.000Z"
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "published": "2026-12-17T21:20:29.000Z"
+  },
+  {
+   "region": "World",
+   "source": "BBC News",
+   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+   "published": "2026-12-17T22:13:02.000Z"
+  },
+  {
+   "region": "World",
+   "source": "BBC News",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "published": "2026-12-17T20:51:07.000Z"
   },
   {
    "region": "World",
@@ -262,38 +318,10 @@
   },
   {
    "region": "World",
-   "source": "BBC News",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "published": "2026-12-17T16:38:34.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News",
-   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-   "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-   "published": "2026-12-17T13:52:29.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News",
-   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-   "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-   "published": "2026-12-17T12:55:51.000Z"
-  },
-  {
-   "region": "World",
    "source": "BBC News Africa",
    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
    "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
    "published": "2026-12-17T10:55:00.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News Africa",
-   "title": "Young Africans hired to play video games for Chinese players",
-   "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-   "published": "2026-12-17T01:28:36.000Z"
   },
   {
    "region": "World",
@@ -325,66 +353,66 @@
   },
   {
    "region": "World",
-   "source": "BBC News Africa",
-   "title": "US plans to end deportation protections for Sudanese nationals",
-   "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
-   "published": "2026-12-17T02:00:21.000Z"
+   "source": "Al Jazeera",
+   "title": "Trump blasts Congress for overriding his Epstein files bill",
+   "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+   "published": "2026-12-17T22:16:29.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-   "published": "2026-12-17T17:37:09.000Z"
+   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+   "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+   "published": "2026-12-17T21:46:18.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-   "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-   "published": "2026-12-17T16:51:48.000Z"
+   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+   "published": "2026-12-17T21:18:33.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-   "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-   "published": "2026-12-17T16:50:34.000Z"
+   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+   "published": "2026-12-17T20:44:18.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Landslide in Peru’s Andean region kills at least 13",
-   "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-   "published": "2026-12-17T16:43:08.000Z"
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "published": "2026-12-17T20:39:15.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-   "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-   "published": "2026-12-17T16:42:17.000Z"
+   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+   "published": "2026-12-17T20:27:04.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-   "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
-   "published": "2026-12-17T16:27:32.000Z"
+   "title": "India and the EU sign landmark free trade agreement",
+   "summary": "Deal will eventually affect billions of dollars in goods.",
+   "published": "2026-12-17T20:26:51.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-   "summary": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
-   "published": "2026-12-17T16:16:57.000Z"
+   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+   "published": "2026-12-17T20:26:51.000Z"
   },
   {
    "region": "World",
-   "source": "Al Jazeera",
-   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-   "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-   "published": "2026-12-17T15:43:36.000Z"
+   "source": "DW",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+   "published": "2026-12-17T19:32:00.000Z"
   },
   {
    "region": "World",
@@ -404,7 +432,7 @@
    "region": "World",
    "source": "DW",
    "title": "India's energy security faces major test amid Middle East conflict",
-   "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+   "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.",
    "published": "2026-12-17T14:27:00.000Z"
   },
   {
@@ -423,66 +451,87 @@
   },
   {
    "region": "World",
-   "source": "DW",
-   "title": "Security Council continues to be in deadlock over next UN chief",
-   "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
-   "published": "2026-12-17T03:41:00.000Z"
+   "source": "France 24",
+   "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+   "summary": "US President Donald Trump on Thursday floated Vice President JD Vance and Secretary of State Marco Rubio as a potential Republican ticket for 2028, praising the pair as a formidable combination while declining to say which man should lead the race to succeed him.",
+   "published": "2026-12-17T22:35:22.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Banksy: New artwork unveiled in Wales",
-   "summary": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a smiley face tangled in power lines.",
-   "published": "2026-12-17T17:03:32.000Z"
+   "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+   "summary": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+   "published": "2026-12-17T22:24:15.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-   "summary": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given local businesses an unexpected boost and become an incredible soft power tool for France. As Emily prepares to say \"Au revoir\", FRANCE 24 looks at the show's impact on the City of Light and the country as a whole.",
-   "published": "2026-12-17T16:38:27.000Z"
+   "title": "Lutnick grilled in US Senate over Nvidia scandal",
+   "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
+   "published": "2026-12-17T22:15:35.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "France scraps legal obligation for married couples to have sex",
-   "summary": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
-   "published": "2026-12-17T16:37:33.000Z"
+   "title": "US Congress override veto of Epstein bill",
+   "summary": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time. But Democrats and members of his own party overwhelmingly disagr",
+   "published": "2026-12-17T21:59:01.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "France ends legal obligation for married couples to have sex",
-   "summary": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legislative change follows a ruling by the European Court of Human Rights, which found France in violation of fundamental rights by recognising a marital duty to have sex.",
-   "published": "2026-12-17T15:56:53.000Z"
+   "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+   "summary": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese-owned wholesale and retail operations in Nigeria. And centuries-old Guinean manuscripts are at the centre of a growing debate over who owns the country’s cultural heritage.",
+   "published": "2026-12-17T21:24:19.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Trump claims will veto Epstein bill 'again and again'",
-   "summary": "US President Donald Trump claimed he would veto a bill forcing the release of more Jeffrey Epstein files \"again and again\" if Congress overrides his veto Thursday, despite not having the constitutional power to do so. Lawmakers have said they will vote on overriding Trump's announcement minutes before a midnight deadline that he was using his presidential powers to veto the Epstein Files Transparency Act II. FRANCE 24's International Affairs Commentator Douglas Herbert tells us more.",
-   "published": "2026-12-17T15:54:53.000Z"
+   "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+   "summary": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+   "published": "2026-12-17T20:51:33.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
-   "summary": "A former Ugandan army commander was arrested on Tuesday on charges of subversion and other crimes against the state, the military said, in the latest crackdown on opposition figures. Prominent opposition leader Gregory Mugisha Muntu challenged long-serving President Yoweri Museveni in the 2021 and 2026 elections. He served as army commander from 1989 to 1998.",
-   "published": "2026-12-17T15:53:31.000Z"
+   "title": "The publishing industry's next chapter: How AI is transforming the sector",
+   "summary": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns about its impact on the creative process.",
+   "published": "2026-12-17T20:19:30.000Z"
   },
   {
    "region": "World",
    "source": "France 24",
-   "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
-   "summary": "The US Justice Department will \"very soon\" indict Alice Huang, the Chinese businesswoman at the heart of the Nvidia scandal, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. Beijing has denied claims that Alice Huang, who had an affair with Nvidia CEO Jensen Huang, is a Chinese spy.",
-   "published": "2026-12-17T15:53:04.000Z"
+   "title": "Comics to the rescue: The antidote for a post-literate world?",
+   "summary": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
+   "published": "2026-12-17T19:45:28.000Z"
   },
   {
    "region": "World",
-   "source": "France 24",
-   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-   "summary": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding an already difficult situation. Fighters from the FRN group – formerly known as the M23 – have advanced to within a few kilometres of the town of Uvira. FRANCE 24's team on the ground reports on how the offensive is affecting local communities and disrupting the supply of essential goods.",
-   "published": "2026-12-17T15:51:49.000Z"
+   "source": "Africanews",
+   "title": "EU hits TikTok with record €1.9 billion fine over 'addictive design'",
+   "summary": "Brussels has hit Chinese social media giant TikTok with a record 1.9 billion euro fine over what it called it’s “addictive design.”",
+   "published": "2026-12-17T20:48:44.000Z"
+  },
+  {
+   "region": "World",
+   "source": "Africanews",
+   "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
+   "summary": "Armed gunmen abducted 22 women in southern Ethiopia this week, demanding ransoms for their release.",
+   "published": "2026-12-17T20:00:34.000Z"
+  },
+  {
+   "region": "World",
+   "source": "Africanews",
+   "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+   "summary": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
+   "published": "2026-12-17T18:36:17.000Z"
+  },
+  {
+   "region": "World",
+   "source": "Africanews",
+   "title": "Nigeria power grip collapses for second time in 24 hours",
+   "summary": "Nigeria’s power grid collapsed again on Thursday - the second time in just over 24 hours.",
+   "published": "2026-12-17T17:51:10.000Z"
   },
   {
    "region": "World",
@@ -508,37 +557,9 @@
   {
    "region": "World",
    "source": "Africanews",
-   "title": "Mogadiscio dénonce la nomination d’un émissaire émirati au Somaliland",
-   "summary": "La Somalie pointe une atteinte à sa souveraineté après la nomination d’un représentant émirati dans cette région qui a proclamé son indépendance en 1991",
-   "published": "2026-12-17T17:46:21.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "Gaza: Displaced families struggle to keep their belongings dry",
-   "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
-   "published": "2026-12-17T17:38:29.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "Algeria president presses France on nuclear test compensation",
-   "summary": "France conducted 17 nuclear tests at several sites in the Algerian Sahara between 1960 and 1966.",
-   "published": "2026-12-17T16:26:22.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-   "summary": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good.",
-   "published": "2026-12-17T16:22:27.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "South Africa's MTN says its Iran unit obtain unauthorised US technology",
-   "summary": "The telecoms giant says its records shows it was involved when Irancell bought the technology through third parties.",
-   "published": "2026-12-17T15:25:24.000Z"
+   "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
+   "summary": "Somalia condemned on Thursday the appointment of a new United Arab Emirates representative to the breakaway region of Somaliland, calling it a \"flagrant violation\" of its sovereignty.",
+   "published": "2026-12-17T18:39:01.000Z"
   }
  ]
 }
