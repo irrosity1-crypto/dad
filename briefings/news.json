@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T21:42:08.649Z",
+ "updatedAt": "2026-12-27T01:26:05.718Z",
  "items": [
   {
    "region": "Ghana",
@@ -42,6 +42,13 @@
    "title": "Basiera Saankara donates 141 motorbikes to NDC youth organisers in Ashanti",
    "summary": "The donation forms part of a nationwide initiative to distribute 828 motorbikes to elected constituency youth organisers across Ghana’s 276 constituencies.",
    "published": "2026-12-26T10:23:19.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Jakpa Palace describes video in which Prez Mahama is being hooted at as misleading",
+   "summary": "In a statement signed by the Secretary to the Yagbonwura, Akunatupewura M. M. Monaaq, the Palace said the video and its accompanying narrative are misleading.",
+   "published": "2026-12-26T21:49:11.000Z"
   },
   {
    "region": "Ghana",
@@ -142,11 +149,18 @@
    "published": "2026-12-26T18:09:18.000Z"
   },
   {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Arrested illegal miners return to same pits because they secure bail in no time – WR Forestry Commission Manager laments",
-   "summary": "He explained that the situation had become increasingly dangerous for forestry officers, as the miners were determined to prevent further arrests.",
-   "published": "2026-12-26T17:55:03.000Z"
+   "region": "World",
+   "source": "BBC News",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "published": "2026-12-27T00:38:41.000Z"
+  },
+  {
+   "region": "World",
+   "source": "BBC News",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "published": "2026-12-27T00:40:13.000Z"
   },
   {
    "region": "World",
@@ -172,16 +186,9 @@
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-   "published": "2026-12-26T18:27:47.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "published": "2026-12-26T20:45:16.000Z"
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "published": "2026-12-26T23:03:13.000Z"
   },
   {
    "region": "World",
@@ -193,16 +200,16 @@
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "published": "2026-12-26T15:19:58.000Z"
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "published": "2026-12-26T20:45:16.000Z"
   },
   {
    "region": "World",
-   "source": "BBC News",
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "published": "2026-12-26T12:10:29.000Z"
+   "source": "BBC News Africa",
+   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+   "published": "2026-12-27T00:03:03.000Z"
   },
   {
    "region": "World",
@@ -228,58 +235,58 @@
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-   "published": "2026-12-26T21:25:48.000Z"
+   "title": "Arab bus driver attacked by group of yeshiva Jews",
+   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+   "published": "2026-12-27T00:12:17.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-   "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-   "published": "2026-12-26T21:21:51.000Z"
+   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+   "published": "2026-12-27T00:00:02.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-   "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-   "published": "2026-12-26T20:47:28.000Z"
+   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+   "published": "2026-12-27T00:00:00.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "published": "2026-12-26T20:22:46.000Z"
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+   "published": "2026-12-26T23:53:03.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-   "published": "2026-12-26T19:31:34.000Z"
+   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+   "published": "2026-12-26T23:26:07.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Can the US block China’s access to AI chips?",
-   "summary": "Trump says he will sign a bill tightening export controls.",
-   "published": "2026-12-26T19:04:00.000Z"
+   "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+   "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+   "published": "2026-12-26T23:25:44.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
-   "published": "2026-12-26T18:44:12.000Z"
+   "title": "How Europe’s security organisation narrowly avoided a breakdown",
+   "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+   "published": "2026-12-26T23:05:52.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-   "published": "2026-12-26T17:54:47.000Z"
+   "title": "Who are Manchester United’s top five January transfer window targets?",
+   "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+   "published": "2026-12-26T22:19:57.000Z"
   },
   {
    "region": "World",
