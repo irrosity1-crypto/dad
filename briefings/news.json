@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-29T18:45:33.501Z",
+ "updatedAt": "2026-12-30T00:29:11.424Z",
  "items": [
   {
    "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Abu Jinapor punches holes in government’s foreign policy",
-   "summary": "The Member of Parliament for Damongo, Samuel Abu Jinapor, has cautioned the government against what he describes as an emerging ideological tilt towards Eastern powers, warning that the trend could undermine Ghana’s long-standing non-aligned foreign policy posture. He said although the government had the right to determine the country’s foreign policy direction, its recent positioning […]",
-   "published": "2026-12-29T05:30:40.000Z"
+   "source": "Starr FM",
+   "title": "Anti-Gay debate: CDD is largely funded by LGBTQ+ community – Yendi MP alleges",
+   "summary": "Abdul Fatawu Alhassan Jofa Esq backs Majority Chief Whip and urges scrutiny of civil society financing",
+   "published": "2026-12-29T19:07:40.000Z"
   },
   {
    "region": "Ghana",
-   "source": "MyJoyOnline",
-   "title": "Election 2028: ‘Bawumia is Ghana’s most prepared politician for presidency’ — Jinapor",
-   "summary": "Former Vice-President Dr Mahamudu Bawumia has the experience and political credentials to lead Ghana, but the New Patriotic Party (NPP) must do considerably more than rely on his record to secure victory in the 2028 general election, Samuel Abu Jinapor has said. The Damongo Member of Parliament (MP) described Dr Bawumia as the most prepared […]",
-   "published": "2026-12-29T04:41:59.000Z"
+   "source": "Starr FM",
+   "title": "NPP’s Ibrahim Adjei condemns Trump’s Cuba strikes, urges AU to denounce attacks",
+   "summary": "Communications team member calls for African Union bloc response and raises possibility of ICC arrest",
+   "published": "2026-12-29T18:59:14.000Z"
   },
   {
    "region": "Ghana",
@@ -67,16 +67,86 @@
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Wristband queues push December concerts to midnight and beyond, analyst says",
-   "summary": "Edem Tsotorme told our Afternoon Show that fans who come at 6pm are still filling the venue at midnight, because swapping a ticket for a wristband takes so long.",
-   "published": "2026-12-29T18:34:00.000Z"
+   "title": "Beyond Business Creation: Why Ghana must give greater attention to intrapreneurship",
+   "summary": "Intrapreneurship, on the other hand, involves individuals demonstrating entrepreneurial behaviour within established organisations.",
+   "published": "2026-12-29T22:26:38.000Z"
   },
   {
    "region": "Ghana",
    "source": "3News",
-   "title": "Styrofoam ban: Ghana risks relying on imported packaging alternatives as local manufacturers struggle to switch – AGI",
-   "summary": "Speaking on TV3’s The Daily Brief on Tuesday, December 29, 2026, Akpeloo warned that the country does not have enough local production capacity to meet demand for alternative packaging products, raising concerns about shortages, higher prices and job losses.",
-   "published": "2026-12-29T18:28:06.000Z"
+   "title": "Govt plans to build 1,450 MW power plant: Where will the gas come from?",
+   "summary": "How did we get there? During dumsor, between 2012 and 2016, we rushed to sign expensive power contracts. By 2019, we had almost twice the generating capacity we needed.",
+   "published": "2026-12-29T22:01:05.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Ayikoi Otoo says a president consults 'his own people' when choosing a Chief Justice",
+   "summary": "The former Attorney-General says consulting the Council of State comes down to telling it who the president wants. The President appoints 14 of its 31 members.",
+   "published": "2026-12-29T21:34:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Seidu Majid, murder suspect in Hohoe, arrested as he reported an assault, police say",
+   "summary": "A 43-year-old man died after a fight at Hohoe Zongo. The police say Seidu Majid allegedly stabbed him with a pair of scissors.",
+   "published": "2026-12-29T21:31:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Friday 8 January is a public holiday for Constitution Day, Interior Ministry says",
+   "summary": "Constitution Day falls on a Thursday, so the day off moves to the Friday. With New Year's Day, that makes two long weekends in a row.",
+   "published": "2026-12-29T21:18:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "GSE Wrap: Ecobank Transnational up 39% in five sessions as index gains 0.32%",
+   "summary": "Ecobank Transnational climbed 7.52% to GH¢1.43 on Tuesday, while MTN Ghana fell 1.34%. The index ended at its highest close since 4 November.",
+   "published": "2026-12-29T19:19:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Companies supplying Ghana stock market data must now register with the SEC",
+   "summary": "The SEC's new guidelines took effect on Tuesday. News organisations, banks and brokers are exempt if the data is an incidental part of their work.",
+   "published": "2026-12-29T19:15:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Two free art shows in Accra close on 16 and 17 January",
+   "summary": "Gallery 1957's anniversary show and a Ghana-Poland photo exhibition in South La end on the same weekend. Two more in Accra stay open longer.",
+   "published": "2026-12-29T19:06:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Sagnarigu MP Atta Issah to host public lecture on 2027 Budget, Ghana’s decade of fiscal performance",
+   "summary": "The Member of Parliament for Sagnarigu, Atta Issah, is set to host a public lecture examining Ghana’s 2027 Budget Statement and the country’s economic and fiscal performance over the past decade.",
+   "published": "2026-12-29T19:04:03.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "We’ll serve as job hunters for graduates of NSS military training - NSA Deputy Director-General",
+   "summary": "Deputy Director-General of the National Service Authority (NSA) in charge of Finance and Administration, Fuseini Donkor, says graduates who complete the Authority’s military orientation programme will receive priority in recruitment into public and private sector organisations.",
+   "published": "2026-12-29T18:58:24.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Supreme Court quashes order to return No. 1 Oxford Street hotel to firm Cheddar co-owns",
+   "summary": "The judge who told a receiver in August to hand the hotel back had no jurisdiction, the Supreme Court has held. Its full reasons are due by 3 February.",
+   "published": "2026-12-29T18:55:00.000Z"
+  },
+  {
+   "region": "Ghana",
+   "source": "3News",
+   "title": "Wristband queues push December concerts to midnight and beyond, analyst says",
+   "summary": "Edem Tsotorme told our Afternoon Show that fans who come at 6pm are still filling the venue at midnight, because swapping a ticket for a wristband takes so long.",
+   "published": "2026-12-29T18:34:00.000Z"
   },
   {
    "region": "Ghana",
@@ -100,88 +170,18 @@
    "published": "2026-12-29T18:02:00.000Z"
   },
   {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "3 arrested for posing as NAIMOS operatives, allegedly extorting miners in Western North Region",
-   "summary": "The suspects, Yaw Ofosu, 47, John Ntiakoh, also known as Kofi, 45, and Frederick Quayson, 38, were picked up at Mile 4, near Enchi, on 27 December 2026.",
-   "published": "2026-12-29T17:56:19.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Replace your gas cylinder after 10 years at most, the Fire Service advises",
-   "summary": "Homes near the sea should change theirs sooner. The Fire Service also explains how to store a cylinder and spot a leak you can't hear.",
-   "published": "2026-12-29T17:56:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Stonebwoy explains what every colour on his custom-made Ghana microphone means",
-   "summary": "A microphone maker built it for him with a gold head and a band in Ghana's colours, and he sang with it at BHIM Festival.",
-   "published": "2026-12-29T17:55:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Falling trees kill four people as storm cuts power across the eastern US",
-   "summary": "Police in Virginia and New York say trees killed four people. The power count peaked at nearly 789,000 customers in 14 states.",
-   "published": "2026-12-29T17:52:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "MTN Nigeria doubles its 5G airwaves in N754bn deal for Mafab's spectrum",
-   "summary": "Nigeria's telecoms regulator has given final approval for the transfer. MTN will pay 30% this year and the rest in 2027.",
-   "published": "2026-12-29T17:50:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Musk, Altman and Zuckerberg to face a US House committee over AI in February",
-   "summary": "Google's Sundar Pichai and Anthropic's Dario Amodei are also on the witness list for the hearing on 9 February.",
-   "published": "2026-12-29T17:49:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Harry Potter series with Paapa Essiedu as Snape breaks HBO's opening record",
-   "summary": "The first episode drew 46.8 million viewers in three days. Episode three comes out at 1am Ghana time on 4 January.",
-   "published": "2026-12-29T17:48:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "National Service sold 25,000 chickens at Christmas and wants a second farm in Ashanti",
-   "summary": "The National Service Authority has sold about 145,000 broilers since 2025 and says its poultry farm in Accra now breaks even.",
-   "published": "2026-12-29T17:31:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "National Service is over budget on military training it wants to make compulsory by 2030",
-   "summary": "The state released GH¢40 million for the first 2,000 trainees, about GH¢20,000 each. A deputy boss says later groups could cost less.",
-   "published": "2026-12-29T17:31:00.000Z"
-  },
-  {
-   "region": "Ghana",
-   "source": "3News",
-   "title": "Transatlantic slave trade, European colonialism, historical responsibility and the case for reparatory justice",
-   "summary": "The trade devastated families and communities, strengthened racialised systems of domination and helped shape the economic and political development of the Atlantic world.",
-   "published": "2026-12-29T17:07:15.000Z"
+   "region": "World",
+   "source": "BBC News",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "published": "2026-12-29T20:40:58.000Z"
   },
   {
    "region": "World",
    "source": "BBC News",
-   "title": "US strike on Havana in maps and images",
-   "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-   "published": "2026-12-29T13:34:52.000Z"
-  },
-  {
-   "region": "World",
-   "source": "BBC News",
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "published": "2026-12-29T01:41:10.000Z"
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "published": "2026-12-29T21:34:32.000Z"
   },
   {
    "region": "World",
@@ -207,9 +207,9 @@
   {
    "region": "World",
    "source": "BBC News",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "published": "2026-12-29T18:33:55.000Z"
+   "published": "2026-12-29T23:46:29.000Z"
   },
   {
    "region": "World",
@@ -238,6 +238,13 @@
    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
    "published": "2026-12-29T11:22:35.000Z"
+  },
+  {
+   "region": "World",
+   "source": "BBC News Africa",
+   "title": "England crumble to huge defeat in second Test",
+   "summary": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+   "published": "2026-12-29T13:15:53.000Z"
   },
   {
    "region": "World",
@@ -249,58 +256,72 @@
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-   "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
-   "published": "2026-12-29T18:01:22.000Z"
+   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+   "published": "2026-12-30T00:01:08.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-   "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-   "published": "2026-12-29T17:43:02.000Z"
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-   "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
-   "published": "2026-12-29T17:04:51.000Z"
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+   "published": "2026-12-29T23:58:34.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
-   "published": "2026-12-29T16:47:17.000Z"
+   "title": "Manchester City draw at Everton to stumble in Premier League title race",
+   "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "published": "2026-12-29T23:52:07.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Russian attack on Ukraine kills three people",
-   "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
-   "published": "2026-12-29T16:44:59.000Z"
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "published": "2026-12-29T23:44:52.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-   "published": "2026-12-29T16:39:01.000Z"
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "published": "2026-12-29T23:42:03.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-   "published": "2026-12-29T16:15:34.000Z"
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "published": "2026-12-29T23:24:49.000Z"
   },
   {
    "region": "World",
    "source": "Al Jazeera",
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-   "published": "2026-12-29T15:53:32.000Z"
+   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "published": "2026-12-29T23:12:08.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "By attacking Cuba, what is Trump trying to achieve?",
+   "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+   "published": "2026-12-29T21:04:00.000Z"
+  },
+  {
+   "region": "World",
+   "source": "DW",
+   "title": "After sweeping victories, Serbia's Student List must now get to work",
+   "summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government.",
+   "published": "2026-12-29T20:04:00.000Z"
   },
   {
    "region": "World",
@@ -346,10 +367,73 @@
   },
   {
    "region": "World",
-   "source": "DW",
-   "title": "5 global economic risks in 2027",
-   "summary": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
-   "published": "2026-12-29T11:42:00.000Z"
+   "source": "France 24",
+   "title": "Trump plans to ban money transfers from the US to Somalia",
+   "summary": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and about 30 injured during a canceled concert by French-Congolese artist Tiakola, are still in shock. And, urban crime typically surges during the end-of-year holiday season in Madagascar. To tackle t",
+   "published": "2026-12-29T21:44:47.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+   "summary": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of building up an offensive military threat.",
+   "published": "2026-12-29T18:50:03.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "In pictures: How France's youth movement sparked protests across Europe",
+   "summary": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups. At the heart of the movement, however, were high-school students asking for better resources for their schools, inspiring similar protests internationally. FRANCE 24 takes a look back at how the movement evolved.",
+   "published": "2026-12-29T18:00:02.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+   "summary": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were sufficiently sophisticated to pose a real threat to the US mainland.",
+   "published": "2026-12-29T17:56:02.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "US strikes on Havana: What prompted the attack and why now?",
+   "summary": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by US adversaries. The White House faced new pressure on Tuesday to provide evidence that Cuba ​posed a threat serious enough, as Democrats challenged President Donald Trump's rationale and American allies called for restraint. For more, FRANCE 24's Sharon Gaffney is joined by Danie",
+   "published": "2026-12-29T17:10:12.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "Gaza: Holding on to joy in an act of defiance",
+   "summary": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding ways to celebrate life despite the devastation around them.",
+   "published": "2026-12-29T17:04:58.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+   "summary": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors. For more analysis on this \"unprecedented\" attack, FRANCE 24's Yuka Royer is joined by Teishan A. Latner",
+   "published": "2026-12-29T17:04:09.000Z"
+  },
+  {
+   "region": "World",
+   "source": "France 24",
+   "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+   "summary": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,\" Guterres said. He added that at a time of growing division and dangerous confrontation, \"the force of law must prevail over the law of force.\"",
+   "published": "2026-12-29T16:48:03.000Z"
+  },
+  {
+   "region": "World",
+   "source": "Africanews",
+   "title": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
+   "summary": "The United States faces mounting international condemnation following its strikes on Cuba. The United States faces mounting international condemnation following its strikes on Cuba.",
+   "published": "2026-12-29T20:48:04.000Z"
+  },
+  {
+   "region": "World",
+   "source": "Africanews",
+   "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+   "summary": "Forced from Niger, Mahamid Arab families are setting up makeshift camps, fleeing with only what they can carry as an end-of-year deadline leaves their future uncertain.",
+   "published": "2026-12-29T20:54:27.000Z"
   },
   {
    "region": "World",
@@ -392,20 +476,6 @@
    "title": "Trump warns of further action against Cuba as New Yorkers protest US strikes",
    "summary": "US President Donald Trump has suggested there is no immediate strategic need to topple Cuba's government, despite escalating pressure on the island. The remarks follow a US strike on a Cuban naval shipyard, marking a further escalation in tensions between the two countries.",
    "published": "2026-12-29T13:32:14.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
-   "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates.",
-   "published": "2026-12-29T11:52:48.000Z"
-  },
-  {
-   "region": "World",
-   "source": "Africanews",
-   "title": "Syria and Egypt condemn regional tensions and Israeli violations",
-   "summary": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
-   "published": "2026-12-29T11:44:16.000Z"
   }
  ]
 }
